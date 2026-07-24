@@ -1,0 +1,36 @@
+{
+  "model": "LGS-2026",
+  "version": "1.0.0",
+  "source": {
+    "type": "anonymous_student_excel",
+    "recordCount": 99,
+    "rawStudentDataIncluded": false
+  },
+  "calculation": {
+    "wrongPenalty": 3,
+    "formula": "puan = sabit + turkceNet*turkce + matematikNet*matematik + fenNet*fen + inkilapNet*inkilap + dinNet*din + ingilizceNet*ingilizce",
+    "coefficients": {
+      "sabit": 188.642524049695,
+      "turkce": 4.16395613469,
+      "matematik": 5.032917648886,
+      "fen": 3.488512437554,
+      "inkilap": 1.915512086011,
+      "din": 2.146091738765,
+      "ingilizce": 1.630721609707
+    },
+    "limits": {
+      "minimumScore": 100,
+      "maximumScore": 500
+    }
+  },
+  "fitQuality": {
+    "rSquared": 0.99819142,
+    "rmse": 2.979517,
+    "mae": 1.179242
+  },
+  "privacy": {
+    "containsNames": false,
+    "containsStudentRows": false,
+    "description": "Yalnızca anonim toplu model katsayıları içerir."
+  }
+}
